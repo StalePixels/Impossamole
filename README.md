@@ -1,0 +1,53 @@
+# Impossamole
+
+An enhancer of Impossamole (Gremlin Graphics and Core Design, 1990) for the ZX Spectrum Next, made with [SPO/OGE](https://github.com/StalePixels/SPOOGE). It is a new engine that plays the original's own file: the maps, the pictures, the rules' tables, the texts and the sounds are read from your copy of the tape.
+
+What is new:
+
+- every picture and every place in many colours, with skies of their own
+- the figures are hardware sprites, and they and the map move in every frame
+- Monty walks behind the grass, the trees and the pillars
+- the loading screen in colour
+
+The game itself is the same: the same levels, enemies, times, scores and controls.
+
+## What you need
+
+- A ZX Spectrum Next, or an emulator that starts NextZXOS. 1 MB is enough.
+- `IMPOSSAM.TAP`, 152632 bytes. The program looks for it in its own folder. If it is not there and the Next is on WiFi, it downloads it.
+
+Copy `Impossamole.nex` to the SD card and open it in the NextZXOS Browser.
+
+## Controls
+
+On the title, `1` to `4` choose the controls and `0` starts.
+
+| | Keyboard | Cursor keys | Joystick |
+|---|---|---|---|
+| left, right | `Z` `X` | `5` `8` | Kempston, or Interface 2 |
+| jump, climb | `O` | `7` | up |
+| down | `K` | `6` | down |
+| kick, use the weapon, buy | `0` | `0` | fire |
+
+`SPACE` is the smart bomb, one in each level. `ENTER` is the pause. `Q` ends the game.
+
+Down at the shop goes in. Four levels can be played in any order, and then the fifth.
+
+## Build
+
+You need Docker, git and Python 3.9 or later.
+
+```
+git submodule update --init
+make release
+```
+
+The program is `build/release/Impossamole.nex`. The build does not need the tape. The tools that paint and test read it in `original/`, which git ignores.
+
+## The original
+
+The original game belongs to its owners. Nothing of it is in this repository or in the program: you bring your own copy of the tape.
+
+## Licence
+
+The framework in the program, Git Init to Games Hit, is Copyright (c) 2026 Xalior/Stale Pixels, under the [MIT licence](https://github.com/StalePixels/gitinit2gameshit/blob/main/LICENSE).
